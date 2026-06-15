@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keuangan Masjid Al-Muttaqin Sultan Adam</title>
+  <meta name="description" content="Sistem Informasi Keuangan Masjid Al-Muttaqin Sultan Adam, Banjarmasin" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236366F1'/%3E%3Cpath d='M16 4l-2.5 3h5L16 4z' fill='%23FCD34D'/%3E%3Crect x='14.5' y='7' width='3' height='2.5' fill='%23FCD34D'/%3E%3Cpath d='M6 28V18c0-5.5 4.5-10 10-10s10 4.5 10 10v10H6z' fill='white'/%3E%3Cpath d='M11 28v-6a5 5 0 0110 0v6H11z' fill='%236366F1'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://unpkg.com/recharts@2.12.7/umd/Recharts.js"></script>
+  <script src="https://unpkg.com/lucide-react@0.383.0/dist/umd/lucide-react.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; background: #F5F6FA; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .animate-spin { animation: spin 1s linear infinite; }
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-thumb { background: #c7c7d0; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+<script type="text/babel">
+// ===== UMD shims for React, Recharts, Lucide =====
+const {
+  useState, useEffect, useMemo, useCallback, useRef
+} = React;
+
+const {
+  LayoutDashboard, ArrowDownToLine, ArrowUpFromLine, ArrowLeftRight, ChevronDown, ChevronRight,
+  FolderInput, FolderOutput, FileBarChart, Wallet, BarChart3, GitCompare,
+  Sparkles, TrendingUp, UserCircle, Settings, DatabaseBackup, ScrollText, Search, Bell,
+  Plus, Pencil, Trash2, X, Download, Upload, Menu,
+  Calendar, ArrowUp, ArrowDown, ListChecks, CheckCircle2,
+  AlertTriangle, Lightbulb, Save, RotateCcw, Landmark, Coins, Receipt,
+  PiggyBank, HandCoins, Building, Lamp, Droplets, Users, Hammer, HeartHandshake,
+  ArrowRight, Loader2, Trash, Info, Wallet2, ClipboardList,
+  Gift, ShoppingCart, Car, BookOpen, Briefcase, Megaphone, Home, Zap,
+  Printer, TrendingDown, Mail, Phone, MapPin, Building2, CreditCard, FileDown, FileUp, FileText
+} = LucideReact;
+
+const {
+  LineChart, Line, AreaChart, Area, BarChart, Bar, PieChart, Pie, Cell,
+  XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer
+} = Recharts;
+
+</script>
+
+<script type="text/babel" src="./app-body.js"></script>
+
+<script type="text/babel">
+  const root = ReactDOM.createRoot(document.getElementById('root'));
+  root.render(React.createElement(App));
+</script>
+</body>
+</html>
